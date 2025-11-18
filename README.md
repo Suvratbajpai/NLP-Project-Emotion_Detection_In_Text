@@ -46,7 +46,3 @@ This project uses classical ML models and NLP preprocessing to classify emotions
   - NLTK  
   - Matplotlib / Seaborn  
 - **Notebook:** Jupyter Notebook (`.ipynb`)
-
----
-
-## 📁 **Project Structure**
