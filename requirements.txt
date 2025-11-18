@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+joblib
+nltk
+matplotlib
+seaborn
+regex
+jupyter
+ipykernel
+streamlit>=1.18
+scikit-learn
+joblib
+pandas
+numpy
+nltk
